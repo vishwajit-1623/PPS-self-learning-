@@ -1,4 +1,4 @@
-#include <stdio.h>
+include <stdio.h>
 
 int main()
 {
@@ -8,11 +8,7 @@ int main()
     // Open file in write mode
     FILE *file = fopen("student.txt", "w");
 
-    // Check whether file opened successfully
-    if (file == NULL)
-    {
-        printf("Error opening file for writing!\n");
-        return 1;
+    // Check whether file opened successf
     }
 
     // Get student details
